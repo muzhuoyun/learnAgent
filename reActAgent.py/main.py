@@ -1,5 +1,9 @@
 from llmAgent import ReActAgent
-from llmApiClient import HelloAgentsLLM
+import sys
+import os
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
+from utils.llmApiClient import HelloAgentsLLM
 from llmSkills import search
 from llmSkillBox import ToolExecutor
 

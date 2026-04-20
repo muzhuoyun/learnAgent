@@ -19,7 +19,11 @@ History: {history}
 """
 
 import re
-from llmApiClient import HelloAgentsLLM
+import sys
+import os
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
+from utils.llmApiClient import HelloAgentsLLM
 from llmSkillBox import ToolExecutor
 
 class ReActAgent:
